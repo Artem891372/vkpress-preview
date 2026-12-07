@@ -13,4 +13,4 @@
 :HL["/vkpress-preview/images/hero-city.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":"(site)","h":32,"c":"$Q2"}]]
-0:{"b":"RJ6Fto-DoaOTHiBBkD84q","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"sWa_XI7yZ9fHRJxbN19tk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
