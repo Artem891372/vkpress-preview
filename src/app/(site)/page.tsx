@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import {
   breakingArticle,
@@ -40,6 +41,27 @@ const HOME_JSON_LD = {
       },
     },
   ],
+};
+
+export const metadata: Metadata = {
+  alternates: { canonical: absoluteUrl("/") },
+  openGraph: {
+    type: "website",
+    locale: "ru_RU",
+    siteName: "ВК Пресс",
+    url: absoluteUrl("/"),
+    title: "ВК Пресс — новости Краснодара и Краснодарского края",
+    description:
+      "Городская и краевая повестка: что произошло, почему это важно и что будет дальше.",
+    images: [
+      {
+        url: `${SITE_URL}/og-vkpress.jpg`,
+        width: 1200,
+        height: 675,
+        alt: "ВК Пресс — новости Краснодара и Краснодарского края",
+      },
+    ],
+  },
 };
 
 export default function HomePage() {

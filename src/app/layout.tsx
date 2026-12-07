@@ -34,9 +34,25 @@ export const metadata: Metadata = {
     type: "website",
     locale: "ru_RU",
     siteName: "ВК Пресс",
+    url: `${SITE_URL}/`,
     title: "ВК Пресс — новости Краснодара и края",
     description:
       "Городская и краевая повестка: что произошло, почему это важно и что будет дальше.",
+    images: [
+      {
+        url: `${SITE_URL}/og-vkpress.jpg`,
+        width: 1200,
+        height: 675,
+        alt: "ВК Пресс — новости Краснодара и Краснодарского края",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ВК Пресс — новости Краснодара и края",
+    description:
+      "Городская и краевая повестка: что произошло, почему это важно и что будет дальше.",
+    images: [`${SITE_URL}/og-vkpress.jpg`],
   },
 };
 
