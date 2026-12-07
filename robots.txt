@@ -1,0 +1,20 @@
+User-Agent: *
+Allow: /
+Disallow: /vkpress-preview/admin/
+Disallow: /vkpress-preview/search/
+
+User-Agent: OAI-SearchBot
+User-Agent: PerplexityBot
+User-Agent: Claude-SearchBot
+User-Agent: Googlebot
+User-Agent: Bingbot
+Allow: /
+
+User-Agent: GPTBot
+User-Agent: ClaudeBot
+User-Agent: Google-Extended
+User-Agent: CCBot
+Allow: /
+
+Host: https://artem891372.github.io/vkpress-preview
+Sitemap: https://artem891372.github.io/vkpress-preview/sitemap.xml
